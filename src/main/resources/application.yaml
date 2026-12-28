@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: paypal
+  config:
+    import: optional:file:.env[.properties]
+paypal:
+  client-id: ${PAYPAL_CLIENT_ID}
+  client-secret: ${PAYPAL_CLIENT_SECRET}
+  mode: ${PAYPAL_MODE:sandbox} # Use 'sandbox' for testing and 'live' for Production
